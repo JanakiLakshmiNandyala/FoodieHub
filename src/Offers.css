@@ -1,0 +1,78 @@
+
+.offers {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(241, 104, 127);
+    margin: 40px 8%;
+    padding: 35px 55px;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.offers-one {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.offers-one p:first-child {
+    color: #141414;
+    font-size: 21px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.offers-one p:nth-child(2) {
+    color: #f3eeeb;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.offers-one h3 {
+    color: #f2eaea;
+    font-size: 15px;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+.coupen {
+    background: white;
+    color: #ff6347;
+    border: 2px dashed #ff6347;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.circle {
+    width: 150px;
+    height: 150px;
+    background: pink;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 8px 20px rgba(255, 99, 71, 0.2);
+}
+
+.circle h2 {
+    font-size: 38px;
+    margin: 0;
+}
+
+.circle p {
+    font-size: 17px;
+    font-weight: bold;
+    margin: 0;
+    letter-spacing: 2px;
+}
+

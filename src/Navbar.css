@@ -1,0 +1,37 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: rgb(240, 178, 178);
+}
+.navbar h2 {
+  font-size: 26px;
+ 
+}
+
+.navbar h2 span {
+  color: rgb(29, 28, 28);
+  font-size: 25px;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.navbar ul li {
+  cursor: pointer;
+  font-size: 22px;
+}
+
+.navbar button {
+  background: rgb(33, 32, 31);
+  color: white;
+  border: none;
+  font-size: 19px;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+}

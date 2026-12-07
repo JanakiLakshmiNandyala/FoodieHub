@@ -1,0 +1,31 @@
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background: rgb(238, 147, 147);
+    color: rgb(30, 29, 29);
+    padding: 45px 8%;
+    gap: 30px;
+}
+
+
+.footer-one,
+.footer-two,
+.footer-three {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.footer-one ,.footer-two, h1,p {
+    color: #030303;
+    font-size: 20px;
+    font-family: Georgia, serif;
+}
+.footer-three p{
+    color: rgb(13, 13, 14);
+    font-size: medium;
+}
+
